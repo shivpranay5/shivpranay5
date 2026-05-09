@@ -1,16 +1,87 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**shivpranay5/shivpranay5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Pranay Reddy
 
-Here are some ideas to get you started:
+### `SWE Intern @ Google · MS CS @ Arizona State University · Los Angeles, USA`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ppranayreddy-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ppranayreddy/)
+[![Website](https://img.shields.io/badge/Website-pranayreddy.netlify.app-22C55E?style=flat&logo=vercel)](https://pranayreddy.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-shivpranay5-181717?style=flat&logo=github)](https://github.com/shivpranay5)
+![Profile Views](https://komarev.com/ghpvc/?username=shivpranay5&color=58a6ff&style=flat&label=views)
+
+</div>
+
+---
+
+```typescript
+const pranay = {
+  role:      "SWE Intern @ Google",
+  school:    "Arizona State University",
+  program:   "MS in Computer Science",
+  location:  "Los Angeles, CA",
+  stack:     ["Python", "TypeScript", "Java", "C++", "CUDA"],
+  interests: ["Distributed Systems", "ML Infrastructure", "GPU Optimization"],
+  vibe:      "build fast, learn faster",
+}; // always shipping
+```
+
+---
+
+## ~/now
+
+- 🔨 &nbsp;Building at **Google** · Los Angeles
+- 📡 &nbsp;Researching distributed inference & large-scale systems
+- 📖 &nbsp;Deep-diving into CUDA programming & GPU optimization
+- 🎯 &nbsp;Goal '26: ship something people actually use
+
+---
+
+## 🛠️ Stack
+
+| AI / ML | Languages | Infra & Data |
+|---------|-----------|--------------|
+| PyTorch · LangChain | Python · TypeScript | Docker · GCP |
+| HuggingFace · scikit-learn | Java · C++ · CUDA | PostgreSQL · MongoDB |
+| Jupyter · FastAPI | React · Node.js | Firebase · Linux |
+
+---
+
+## 🚀 Featured Projects
+
+### [GeoSpatial HyperSpectral Image Classification](https://github.com/shivpranay5/GeoSpatial_HyperSpectral_ImageClassification)
+> Research project applying deep learning to classify geospatial hyperspectral imagery — pushing the limits of remote sensing with neural approaches.
+`Jupyter Notebook` · ⭐ 2
+
+### [HiFlow — Push-Relabel MaxFlow Algorithm](https://github.com/shivpranay5/HiFlow-Push-Relabel-MaxFlow-Algorithm)
+> Optimized CUDA-accelerated implementation of the Push-Relabel maximum flow algorithm. GPU-parallel graph algorithms at scale.
+`CUDA` · ⭐ 1
+
+### [Hypervision — AI Robotic Stick for Blind People](https://github.com/shivpranay5/Hypervision_BlindPeople_SmartRobot)
+> Smart AI-powered assistive robotic stick designed to help visually impaired individuals navigate environments safely and independently.
+`Python` · ⭐ 1
+
+### [Zoom Classmate Buddy](https://github.com/shivpranay5/zoom-classmate-buddy)
+> Hackathon winner — AI Innovation Hacks. An intelligent classroom companion built on top of Zoom.
+`Python`
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Pranay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shivpranay5&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shivpranay5&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=shivpranay5&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=21262d&ring=58a6ff&fire=ffa657&currStreakLabel=c9d1d9)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+<div align="center">
+
+*— building things that matter · Los Angeles · 2026*
+
+</div>
