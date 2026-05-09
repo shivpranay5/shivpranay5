@@ -109,9 +109,6 @@ const pranay = {
 
 <div align="center">
 
-![Pranay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shivpranay5&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&cache_seconds=1800&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shivpranay5&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&cache_seconds=1800)
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=shivpranay5&theme=dark&hide_border=true&background=0d1117&stroke=21262d&ring=58a6ff&fire=ffa657&currStreakLabel=c9d1d9&sideLabels=c9d1d9)](https://github.com/shivpranay5)
 
