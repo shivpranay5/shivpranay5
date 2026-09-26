@@ -2,7 +2,7 @@
 
 # Pranay Reddy
 
-### `SWE Intern @ Google · MS CS @ Arizona State University · Los Angeles, USA`
+### `Data Engineer Intern at Amazon, EX-SWE Intern @ Google(SU'26) · MS CS @ Arizona State University · Los Angeles, USA`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ppranayreddy-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ppranayreddy/)
 [![Website](https://img.shields.io/badge/Website-pranayreddy.netlify.app-22C55E?style=flat&logo=vercel)](https://pranayreddy.netlify.app/)
